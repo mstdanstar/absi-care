@@ -3,6 +3,7 @@
 import { useState, useTransition } from "react";
 import type { Customer } from "@/lib/supabase/types";
 import CustomerForm from "./CustomerForm";
+import PhotoThumb from "./PhotoThumb";
 import { deleteCustomer, updateCustomer } from "./actions";
 
 export default function CustomerRow({
@@ -35,12 +36,7 @@ export default function CustomerRow({
     <tr className="border-t border-zinc-200 dark:border-zinc-800">
       <td className="px-3 py-2">
         {photoUrl ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={photoUrl}
-            alt={`${customer.name} foot`}
-            className="h-12 w-12 rounded-md object-cover border border-zinc-200 dark:border-zinc-700"
-          />
+          <PhotoThumb src={photoUrl} alt={`${customer.name} foot`} />
         ) : (
           <div className="h-12 w-12 rounded-md border border-dashed border-zinc-300 dark:border-zinc-700 flex items-center justify-center text-xs text-zinc-400">
             —
