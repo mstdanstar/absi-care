@@ -9,7 +9,7 @@ export default function LoginPage() {
   return (
     <div className="rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 shadow-sm">
       <h1 className="text-2xl font-semibold mb-1">Sign in</h1>
-      <p className="text-sm text-zinc-500 mb-6">Welcome back to FIXIFOOT.</p>
+      <p className="text-sm text-zinc-500 mb-6">Welcome back to ABSI Care.</p>
       <form action={formAction} className="flex flex-col gap-4">
         <label className="flex flex-col gap-1 text-sm">
           <span>Email</span>

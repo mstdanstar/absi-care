@@ -18,7 +18,7 @@ export default async function NavBar() {
     <header className="border-b border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900">
       <div className="mx-auto max-w-5xl px-4 py-3 flex items-center justify-between gap-4">
         <Link href="/" className="font-semibold tracking-tight">
-          FIXIFOOT
+          ABSI Care
         </Link>
         <nav className="flex items-center gap-4 text-sm">
           <Link href="/" className="hover:underline">Dashboard</Link>

@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "FIXIFOOT",
+  title: "ABSI Care",
   description: "Finance tracker",
 };
 
