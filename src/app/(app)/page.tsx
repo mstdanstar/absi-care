@@ -16,7 +16,7 @@ export default async function DashboardPage() {
             href="/customers"
             className="rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-5 hover:shadow-sm"
           >
-            <h2 className="font-medium mb-1">CRM Costumer information</h2>
+            <h2 className="font-medium mb-1">CRM Customer information</h2>
             <p className="text-sm text-zinc-500">
               Contact info and foot photos.
             </p>

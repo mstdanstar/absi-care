@@ -36,7 +36,7 @@ export default async function CustomersPage() {
   return (
     <div className="flex flex-col gap-6">
       <div>
-        <h1 className="text-2xl font-semibold">CRM Costumer information</h1>
+        <h1 className="text-2xl font-semibold">CRM Customer information</h1>
         <p className="text-sm text-zinc-500">
           Store contact info and a foot photo for every customer.
         </p>

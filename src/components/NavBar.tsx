@@ -25,7 +25,7 @@ export default async function NavBar() {
           {isAdmin && (
             <>
               <Link href="/customers" className="hover:underline">
-                CRM Costumer information
+                CRM Customer information
               </Link>
               <Link href="/transactions" className="hover:underline">
                 Transactions
