@@ -88,21 +88,42 @@ export default function CustomerForm({
               className="h-16 w-16 rounded-md object-cover border border-zinc-200 dark:border-zinc-700"
             />
           )}
-          <input
-            name="photo"
-            type="file"
-            accept="image/*"
-            className="text-sm"
-            onChange={(e) => {
-              const f = e.target.files?.[0];
-              if (f) {
-                setNewPreview(URL.createObjectURL(f));
-                setRemovePhoto(false);
-              } else {
-                setNewPreview(null);
-              }
-            }}
-          />
+          <label className="inline-flex items-center gap-2 rounded-md border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 hover:bg-zinc-100 dark:hover:bg-zinc-700 px-3 py-1.5 text-sm cursor-pointer">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="17 8 12 3 7 8" />
+              <line x1="12" y1="3" x2="12" y2="15" />
+            </svg>
+            <span>{newPreview ? "Change photo" : "Upload photo"}</span>
+            <input
+              name="photo"
+              type="file"
+              accept="image/*"
+              className="sr-only"
+              onChange={(e) => {
+                const f = e.target.files?.[0];
+                if (f) {
+                  setNewPreview(URL.createObjectURL(f));
+                  setRemovePhoto(false);
+                } else {
+                  setNewPreview(null);
+                }
+              }}
+            />
+          </label>
+          {newPreview && (
+            <span className="text-xs text-zinc-500">Photo selected</span>
+          )}
           {initial?.photo_path && !removePhoto && !newPreview && (
             <button
               type="button"
