@@ -18,3 +18,14 @@ export type Transaction = {
   created_by: string | null;
   created_at: string;
 };
+
+export type Customer = {
+  id: string;
+  name: string;
+  email: string | null;
+  phone: string | null;
+  photo_path: string | null;
+  created_by: string | null;
+  created_at: string;
+  updated_at: string;
+};

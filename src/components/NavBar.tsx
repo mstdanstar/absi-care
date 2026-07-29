@@ -24,6 +24,9 @@ export default async function NavBar() {
           <Link href="/" className="hover:underline">Dashboard</Link>
           {isAdmin && (
             <>
+              <Link href="/customers" className="hover:underline">
+                Customers
+              </Link>
               <Link href="/transactions" className="hover:underline">
                 Transactions
               </Link>
