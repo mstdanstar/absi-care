@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { getProfile } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
@@ -18,15 +17,8 @@ export default async function NavBar() {
   return (
     <header className="border-b border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900">
       <div className="mx-auto max-w-5xl px-4 py-3 flex items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-2">
-          <Image
-            src="/logo.png"
-            alt="ABSI Care"
-            width={140}
-            height={97}
-            priority
-            className="h-9 w-auto"
-          />
+        <Link href="/" className="font-semibold tracking-tight">
+          ABSI Care
         </Link>
         <nav className="flex items-center gap-4 text-sm">
           <Link href="/" className="hover:underline">Dashboard</Link>
