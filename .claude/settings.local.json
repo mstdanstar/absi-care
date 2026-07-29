@@ -20,7 +20,22 @@
       "Bash(git commit *)",
       "Bash(git remote *)",
       "Bash(git push *)",
-      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm run build 2>&1 | Select-Object -Last 30)"
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm run build 2>&1 | Select-Object -Last 30)",
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm install --no-save pdf-img-convert 2>&1 | Select-Object -Last 5)",
+      "PowerShell(Get-Command magick,pdftoppm,pdftocairo,gs -ErrorAction SilentlyContinue)",
+      "PowerShell(winget install --id ImageMagick.ImageMagick --accept-source-agreements --accept-package-agreements --disable-interactivity 2>&1)",
+      "PowerShell(winget install --id ArtifexSoftware.GhostScript --accept-source-agreements --accept-package-agreements --disable-interactivity 2>&1)",
+      "PowerShell(winget search ghostscript 2>&1)",
+      "PowerShell(winget search gpl.ghostscript 2>&1)",
+      "PowerShell(winget search Artifex 2>&1)",
+      "PowerShell(winget install --id ArtifexSoftware.mutool --accept-source-agreements --accept-package-agreements --disable-interactivity 2>&1)",
+      "PowerShell(Add-Type -AssemblyName System.Drawing; $img = [System.Drawing.Image]::FromFile\\(\"$PWD\\\\public\\\\logo.png\"\\); Write-Host \"Size: $\\($img.Width\\) x $\\($img.Height\\)\"; $img.Dispose\\(\\))",
+      "mcp__chrome-devtools__navigate_page",
+      "PowerShell($magick = \"C:\\\\Program Files\\\\ImageMagick-7.1.2-Q16-HDRI\\\\magick.exe\"; & $magick \"public\\\\logo.png\" -trim +repage -bordercolor white -border 40 \"public\\\\logo.png\" 2>&1; Add-Type -AssemblyName System.Drawing; $img = [System.Drawing.Image]::FromFile\\(\"$PWD\\\\public\\\\logo.png\"\\); Write-Host \"Trimmed size: $\\($img.Width\\) x $\\($img.Height\\)\"; $img.Dispose\\(\\))",
+      "PowerShell($magick = \"C:\\\\Program Files\\\\ImageMagick-7.1.2-Q16-HDRI\\\\magick.exe\"; & $magick \"public\\\\logo.png\" -resize 800x \"public\\\\logo.png\" 2>&1; & $magick \"public\\\\logo.png\" -crop 100%x60%+0+0 +repage -trim +repage -resize 512x512 -background none -gravity center -extent 512x512 \"src\\\\app\\\\icon.png\" 2>&1; Get-ChildItem public\\\\logo.png, src\\\\app\\\\icon.png | Select-Object FullName,Length)",
+      "PowerShell($mutool = \"C:\\\\Users\\\\admin\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\ArtifexSoftware.mutool_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\mupdf-1.23.0-windows\\\\mutool.exe\"; & $mutool draw -r 300 -o \"public\\\\logo-raw.png\" \"C:\\\\Users\\\\admin\\\\Downloads\\\\ABSI Care Master Logo.pdf\" 2>&1; $magick = \"C:\\\\Program Files\\\\ImageMagick-7.1.2-Q16-HDRI\\\\magick.exe\"; & $magick \"public\\\\logo-raw.png\" -trim +repage -bordercolor white -border 40 -resize 800x \"public\\\\logo.png\" 2>&1; & $magick \"public\\\\logo.png\" -format \"%[colorspace] %[mean]\" info: 2>&1)",
+      "PowerShell($magick = \"C:\\\\Program Files\\\\ImageMagick-7.1.2-Q16-HDRI\\\\magick.exe\"; & $magick \"public\\\\logo-raw.png\" -trim +repage -crop 100%x68%+0+0 +repage -trim +repage -resize \"480x480>\" -background white -gravity center -extent 512x512 \"src\\\\app\\\\icon.png\" 2>&1; Remove-Item public\\\\logo-raw.png -Force)",
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm run build 2>&1 | Select-Object -Last 15)"
     ]
   }
 }
